@@ -1,4 +1,2 @@
-def hello():
-    print("hello")
-
-hello()
+def greet_white():
+    print("hello white")
